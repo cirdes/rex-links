@@ -1,0 +1,41 @@
+main.swift
+  s_e2c05f02adc080::t_410e35cbf44fcd 4-84,91
+  s_e2c05f02adc080::t_6c4970d6f58a2c 1-3
+  s_e2c05f02adc080::t_3b2cbf5948a242 85-90
+  s_e2c05f02adc080::t_1d5200c711a7f9 92-94
+  s_e2c05f02adc080::t_c0f04cb8aa0ad1 95-98
+build.sh
+  s_e2c05f02adc080::t_41f25b1267b98c 12-47,63,72
+  s_e2c05f02adc080::t_0242b3b80b4f20 9-11
+  s_e2c05f02adc080::t_cc36b53cceefb8 48-50,60-62
+  s_e2c05f02adc080::t_d64480fb3ab167 64-66,69-71
+  s_e2c05f02adc080::t_271679661e382a 73-75
+  s_e2c05f02adc080::t_c70890f5b1e7c1 1-8,51-59,67-68,76
+README.md
+  s_e2c05f02adc080::t_71197bab51e493 11-68
+  s_e2c05f02adc080::t_d2e4955873d502 1-10,69-72
+.gitignore
+  s_e2c05f02adc080::t_91c14803d1ec1a 1-2
+Info.plist
+  s_e2c05f02adc080::t_83f58e62e81830 1-38
+LICENSE
+  s_e2c05f02adc080::t_84ca896120addb 1-21
+init.lua
+  s_e2c05f02adc080::t_9d81a055cc11b0 1-119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "eadee03e6eeb1f786f1b3fb02a02f6a5dcad1dba",
+  "prompts": {},
+  "sessions": {
+    "s_e2c05f02adc080": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f890439d-ca46-4d4d-a42f-21263a09c0c9",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Cirdes <cirdes@linkana.com>"
+    }
+  }
+}
